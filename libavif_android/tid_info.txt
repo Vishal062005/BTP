@@ -1,0 +1,20 @@
+Cmdline: /data/local/tmp/simpleperf record -p 10911 -e cpu-cycles -g --cpu 0-7 --duration 30 -o native_cpu.perf
+Arch: arm64
+Event: cpu-cycles (type 0, config 0)
+Samples: 191
+Event count: 69780014
+
+Overhead  Tid
+12.51%    14442
+11.91%    14443
+11.11%    14440
+10.74%    14445
+10.30%    14446
+9.81%     14439
+9.09%     14444
+5.52%     14448
+5.35%     14436
+4.98%     11080
+4.60%     14435
+2.75%     11084
+1.33%     11089
